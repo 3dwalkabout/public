@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/caulfield-image-target_luminance.png",
+  "metadata": null,
+  "name": "caulfield-image-target",
+  "type": "PLANAR",
+  "properties": {
+    "left": 157,
+    "top": 0,
+    "width": 941,
+    "height": 1254,
+    "isRotated": false,
+    "originalWidth": 1254,
+    "originalHeight": 1254
+  },
+  "resources": {
+    "originalImage": "caulfield-image-target_original.png",
+    "croppedImage": "caulfield-image-target_cropped.png",
+    "thumbnailImage": "caulfield-image-target_thumbnail.png",
+    "luminanceImage": "caulfield-image-target_luminance.png"
+  },
+  "created": 1795663007657,
+  "updated": 1795663007657
+}
